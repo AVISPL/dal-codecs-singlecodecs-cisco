@@ -105,7 +105,6 @@ import com.avispl.symphony.api.dal.monitor.Monitorable;
 import com.avispl.symphony.dal.communicator.RestCommunicator;
 import com.avispl.symphony.dal.util.StringUtils;
 import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.dataformat.xml.XmlMapper;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMethod;
@@ -3525,7 +3524,7 @@ public class CiscoCommunicator extends RestCommunicator implements CallControlle
             updateLatestControlTimestamp();
             updateLocalControllableProperty(property, value);
         } else {
-            throw new CommandFailureException("putxml", new ObjectMapper().writeValueAsString(command), response);
+            throw new CommandFailureException("putxml", xmlMapper.writeValueAsString(command), response);
         }
     }
 

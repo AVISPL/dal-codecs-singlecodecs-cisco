@@ -6,7 +6,7 @@
 
     <groupId>com.avispl.symphony.dal.device.cisco</groupId>
     <artifactId>symphony-dal-communicator-cisco</artifactId>
-    <version>1.2.0</version>
+    <version>1.2.1</version>
     <properties>
         <symphonyApiVersion>RELEASE</symphonyApiVersion>
         <timestamp>${maven.build.timestamp}</timestamp>
@@ -189,7 +189,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.dataformat</groupId>
       <artifactId>jackson-dataformat-xml</artifactId>
-      <version>2.14.2</version>
+      <version>2.20.1</version>
       <scope>provided</scope>
     </dependency>
     <dependency>

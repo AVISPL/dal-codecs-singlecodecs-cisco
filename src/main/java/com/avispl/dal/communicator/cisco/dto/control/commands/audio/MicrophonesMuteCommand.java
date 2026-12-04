@@ -17,6 +17,7 @@ import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlProperty;
 
 @JsonInclude(JsonInclude.Include.NON_EMPTY)
 public class MicrophonesMuteCommand extends AudioCommand {
+    @JsonInclude(JsonInclude.Include.NON_NULL)
     private static class Microphones {
         @JacksonXmlProperty(localName="Mute")
         private MicrophonesMute mute;
